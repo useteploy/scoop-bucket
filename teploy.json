@@ -1,19 +1,19 @@
 {
-    "version": "0.1.64",
+    "version": "0.1.65",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/useteploy/teploy-cli/releases/download/v0.1.64/teploy_windows_amd64.zip",
+            "url": "https://github.com/useteploy/teploy-cli/releases/download/v0.1.65/teploy_windows_amd64.zip",
             "bin": [
                 "teploy.exe"
             ],
-            "hash": "2a32af8f3d9bbea9b5c58a438db94730f902a34f5a8cddfcc9b5e82ee5be10f4"
+            "hash": "9789721523b0bc86dab7276e8088c03222388105ee182ebdf64c4ceeb41d2abc"
         },
         "arm64": {
-            "url": "https://github.com/useteploy/teploy-cli/releases/download/v0.1.64/teploy_windows_arm64.zip",
+            "url": "https://github.com/useteploy/teploy-cli/releases/download/v0.1.65/teploy_windows_arm64.zip",
             "bin": [
                 "teploy.exe"
             ],
-            "hash": "9aae0e4e93fff7f920a8367b8eac3ebc4a19ab5d2e36795008e304d329756947"
+            "hash": "ef8517fdf17e422e146801c593395bfc51e31aa8f6ff1d38cca1b9f6128bfc65"
         }
     },
     "homepage": "https://github.com/useteploy/teploy-cli",
